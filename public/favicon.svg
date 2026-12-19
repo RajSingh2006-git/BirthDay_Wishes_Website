@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="A Beautiful Day for Jyoti Aunty">
+  <rect width="64" height="64" rx="32" fill="#FFFDF8" />
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#C8A96A" stroke-width="1.5" />
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#F4DDE2" stroke-width="1.5" />
+  <text
+    x="32"
+    y="42"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-size="30"
+    fill="#51423F"
+  >J</text>
+</svg>

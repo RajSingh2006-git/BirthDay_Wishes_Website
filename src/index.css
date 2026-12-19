@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-hand: "Caveat", cursive;
+
+  --color-ivory: #FFFDF8;
+  --color-ivory-warm: #FAF4EA;
+  --color-blush: #F4DDE2;
+  --color-blush-soft: #F9EBEE;
+  --color-rose: #C98F9B;
+  --color-rose-deep: #A66A77;
+  --color-sage: #A7AD91;
+  --color-sage-deep: #6E7659;
+  --color-gold: #C8A96A;
+  --color-gold-soft: #E5D4B1;
+  --color-espresso: #51423F;
+  --color-espresso-muted: #76645F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-ivory);
+    color: var(--color-espresso);
+    background-image:
+      radial-gradient(ellipse 80% 50% at 15% 10%, rgba(244, 221, 226, 0.28), transparent 65%),
+      radial-gradient(ellipse 70% 55% at 85% 35%, rgba(167, 173, 145, 0.12), transparent 60%),
+      radial-gradient(ellipse 80% 60% at 50% 85%, rgba(244, 221, 226, 0.2), transparent 70%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+    color: var(--color-espresso);
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-rose-deep);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle handmade cotton paper grain overlay */
+.paper-surface {
+  background-color: #FFFBF4;
+  background-image:
+    radial-gradient(rgba(200, 169, 106, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(201, 143, 155, 0.05) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.gold-hairline {
+  border-color: rgba(200, 169, 106, 0.45);
+}
+
+.soft-stationery-shadow {
+  box-shadow:
+    0 24px 60px -28px rgba(81, 66, 63, 0.16),
+    0 8px 24px -16px rgba(201, 143, 155, 0.18);
+}
+
+.photo-mat-shadow {
+  box-shadow:
+    0 18px 42px -22px rgba(81, 66, 63, 0.18),
+    0 4px 12px -6px rgba(81, 66, 63, 0.08);
+}
+
+.editorial-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.editorial-divider::before,
+.editorial-divider::after {
+  content: "";
+  height: 1px;
+  width: 4rem;
+  background: linear-gradient(90deg, transparent, rgba(200, 169, 106, 0.65), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
